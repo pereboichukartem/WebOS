@@ -262,7 +262,7 @@ function initTerminal() {
 
       case 'open':
         const appName = args[0]?.toLowerCase();
-        const validApps = ['crypto', 'notes', 'settings', 'terminal'];
+        const validApps = ['crypto', 'notes', 'settings', 'terminal', 'mines'];
         if (validApps.includes(appName)) {
           const targetWin = document.getElementById(`window-${appName}`);
           if (targetWin) {

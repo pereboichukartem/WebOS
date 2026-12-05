@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
   <link rel="stylesheet" href="css/main.css">
   <link rel="stylesheet" href="css/apps.css">
 </head>
+
 <body>
 
   <!-- Робочий стіл -->
@@ -32,6 +34,10 @@
       <div class="desktop-icon" data-target="window-settings">
         <span class="icon-emoji">⚙️</span>
         <span class="icon-title">Налаштування</span>
+      </div>
+      <div class="desktop-icon" data-target="window-mines">
+        <span class="icon-emoji">💣</span>
+        <span class="icon-title">CyberMines</span>
       </div>
     </div>
 
@@ -94,6 +100,17 @@
         <p>Тут буде вибір шпалер та кольорів теми...</p>
       </div>
     </section>
+    <section id="window-mines" class="window hidden" style="top: 110px; left: 220px;">
+      <header class="window-header">
+        <span class="window-title">💣 CyberMines — Крипто-Сапер</span>
+        <div class="window-controls">
+          <button class="btn-minimize" title="Згорнути">—</button>
+          <button class="btn-maximize" title="На весь екран">□</button>
+          <button class="btn-close" title="Закрити">✕</button>
+        </div>
+      </header>
+      <div class="window-body" id="mines-app"></div>
+    </section>
 
   </main>
 
@@ -117,5 +134,7 @@
   <script src="js/terminal.js"></script>
   <script src="js/notes.js"></script>
   <script src="js/settings.js"></script>
+  <script src="js/mines.js"></script>
 </body>
+
 </html>
