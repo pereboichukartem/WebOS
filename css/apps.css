@@ -601,3 +601,95 @@
 .notes-textarea:focus {
   border-color: var(--accent-color);
 }
+@media (max-width: 768px) {
+  /* CryptoEx: одна колонка + скрол */
+  #crypto-app {
+    height: auto;
+    overflow: visible;
+  }
+
+  .crypto-header {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 10px 12px;
+  }
+
+  .crypto-stat-value {
+    font-size: 15px;
+  }
+
+  .crypto-status {
+    justify-self: start;
+    align-self: center;
+  }
+
+  .crypto-main {
+    grid-template-columns: 1fr;
+  }
+
+  .crypto-left {
+    overflow: visible;
+  }
+
+  .crypto-row {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "coin price"
+      "owned actions";
+    gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .crypto-coin { grid-area: coin; }
+  .crypto-price { grid-area: price; text-align: right; }
+  .crypto-owned { grid-area: owned; text-align: left; }
+  .crypto-actions { grid-area: actions; justify-content: flex-end; }
+
+  .crypto-history-box {
+    max-height: 220px;
+  }
+
+  /* CyberMines: поле зверху, керування знизу або в одну колонку */
+  #mines-app {
+    grid-template-columns: 1fr;
+    height: auto;
+    gap: 14px;
+  }
+
+  .mines-board-wrap {
+    order: -1;
+  }
+
+  .mines-grid {
+    grid-template-columns: repeat(5, minmax(44px, 1fr));
+    grid-template-rows: repeat(5, minmax(44px, 1fr));
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 1 / 1;
+    gap: 6px;
+  }
+
+  .mine-cell {
+    font-size: 18px;
+  }
+
+  .mines-sidebar {
+    height: auto;
+  }
+
+  /* CyberNotes: зручна висота під клавіатуру */
+  .notes-textarea {
+    min-height: 55dvh;
+    font-size: 15px;
+  }
+
+  /* Boot Screen */
+  .boot-title {
+    font-size: 20px;
+  }
+
+  .boot-bar {
+    width: 200px;
+  }
+}
