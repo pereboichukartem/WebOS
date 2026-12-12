@@ -11,7 +11,35 @@
 </head>
 
 <body>
+  <div id="boot-screen">
+    <div class="boot-content">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="boot-logo">
+        <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(0, 240, 255, 0.15)" stroke-width="1.5"
+          stroke-dasharray="4 6" />
+        <path d="M16 64 C20 32, 52 14, 76 26" fill="none" stroke="#00f0ff" stroke-width="1.4" stroke-linecap="round"
+          opacity="0.85" />
+        <path d="M84 36 C80 68, 48 86, 24 74" fill="none" stroke="#6366f1" stroke-width="1.4" stroke-linecap="round"
+          opacity="0.85" />
+        <path d="M30 72 L30 28 L43 28 L59 55 L59 28 L69 28 L69 72 L56 72 L40 45 L40 72 Z" fill="url(#boot-grad)"
+          stroke="#00f0ff" stroke-width="1.5" stroke-linejoin="round" />
+        <defs>
+          <linearGradient id="boot-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00f0ff" />
+            <stop offset="60%" stop-color="#1d4ed8" />
+            <stop offset="100%" stop-color="#6366f1" />
+          </linearGradient>
+        </defs>
+      </svg>
 
+      <div class="boot-title">NEXUS <span>WebOS</span></div>
+
+      <div class="boot-bar">
+        <div class="boot-progress"></div>
+      </div>
+
+      <div class="boot-status" id="boot-status">Ініціалізація ядра...</div>
+    </div>
+  </div>
   <!-- Робочий стіл -->
   <main id="desktop">
 

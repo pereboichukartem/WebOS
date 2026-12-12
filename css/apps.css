@@ -494,3 +494,110 @@
 .mine-cell.dim {
   opacity: 0.45;
 }
+/* Налаштування (Settings) */
+#settings-app {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.settings-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.settings-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  opacity: 0.7;
+  letter-spacing: 0.5px;
+}
+
+.settings-colors,
+.settings-wallpapers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.color-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.color-btn:hover {
+  transform: scale(1.1);
+}
+
+.color-btn.active {
+  border-color: #ffffff;
+}
+
+.wp-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border-glass);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-main);
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.wp-btn:hover,
+.wp-btn.active {
+  border-color: var(--accent-color);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Нотатник (CyberNotes) */
+#notes-app {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+}
+
+.notes-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.notes-clear-btn {
+  padding: 5px 12px;
+  border: none;
+  border-radius: 5px;
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.notes-textarea {
+  flex: 1;
+  width: 100%;
+  min-height: 240px;
+  resize: none;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-glass);
+  background: rgba(9, 12, 16, 0.75);
+  color: var(--text-main);
+  font-family: 'Consolas', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  outline: none;
+}
+
+.notes-textarea:focus {
+  border-color: var(--accent-color);
+}

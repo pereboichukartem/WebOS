@@ -134,3 +134,20 @@ function initBattery() {
     batteryEl.textContent = '🔌 AC Power';
   }
 }
+document.addEventListener('DOMContentLoaded', () => {
+  const bootScreen = document.getElementById('boot-screen');
+  const bootStatus = document.getElementById('boot-status');
+  if (!bootScreen) return;
+
+  setTimeout(() => {
+    if (bootStatus) bootStatus.textContent = 'Завантаження модулів...';
+  }, 700);
+
+  setTimeout(() => {
+    if (bootStatus) bootStatus.textContent = 'Готово';
+  }, 1500);
+
+  setTimeout(() => {
+    bootScreen.classList.add('hidden');
+  }, 2000);
+});
